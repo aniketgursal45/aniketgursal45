@@ -95,4 +95,6 @@ I enjoy designing APIs, managing databases, and building scalable applications. 
   <img src="https://komarev.com/ghpvc/?username=aniketgursal45&amp;color=674B9D&amp;style=flat-square&amp;label=Profile+Views" alt="Profile views">
 </p>
 
-<img src="./assets/night.svg" width="100%" alt="">
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,100:1565C0&height=100&section=footer" width="100%" alt="">
+</div>
