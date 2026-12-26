@@ -1,113 +1,90 @@
-<div align="center">
+<!-- Keep assets/ beside this file. Both banners contain their own CSS animation. -->
+<picture>
+  <source media="(max-width: 680px)" srcset="./assets/pune-mobile.svg">
+  <img src="./assets/pune.svg" width="100%" alt="Aniket Gursal · Full-Stack Developer and Java Backend Engineer · Pune, India">
+</picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1565C0,100:0D47A1&height=200&section=header&text=Aniket%20Gursal&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Java%20Backend%20Engineer&descAlignY=55&descAlign=50" />
+## <img src="./assets/coffee.svg" width="26" alt=""> About Me
 
-</div>
+Hi, I'm **Aniket Gursal**, a full-stack developer and Java backend engineer from **Pune, India**.
 
-<div align="center">
+I build web applications with **Java, Spring Boot, REST APIs, MySQL, React.js, Hibernate, and JPA**. During my internship at **Nexanova Protech**, I worked on backend development, database operations, and web applications.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=1565C0&center=true&vCenter=true&width=600&lines=Java+%2B+Spring+Boot+Developer;Full+Stack+Web+Developer;React.js+%2B+REST+API+Builder;Building+Scalable+Backend+Systems)](https://git.io/typing-svg)
+I enjoy designing APIs, managing databases, and building scalable applications. I'm looking for opportunities to solve real-world problems, contribute to innovative projects, and keep growing as a developer.
 
-</div>
+## <img src="./assets/projects.svg" width="26" alt=""> Featured Projects
 
----
+<table>
+  <tr>
+    <td width="25%" align="center">
+      <a href="https://tastytrack-app.netlify.app"><img src="./assets/tastytrack.svg" width="180" alt="TastyTrack demo"></a>
+    </td>
+    <td>
+      <strong>TastyTrack</strong><br>
+      A full-stack food ordering platform with JWT authentication, cart management, and real-time order tracking.<br>
+      <sub>React.js · Spring Boot · MySQL</sub><br>
+      <a href="https://tastytrack-app.netlify.app">Live&nbsp;demo</a> · <a href="https://github.com/aniketgursal45/tastytrack-frontend">Frontend&nbsp;code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="25%" align="center">
+      <a href="https://github.com/aniketgursal45/online-shopping-cart-system"><img src="./assets/shopping-cart.svg" width="180" alt="Shopping cart code"></a>
+    </td>
+    <td>
+      <strong>Online Shopping Cart System</strong><br>
+      An MVC e-commerce application with login, a shopping cart, checkout, and admin CRUD operations.<br>
+      <sub>JSP · Servlets · JDBC · MySQL</sub><br>
+      <a href="https://github.com/aniketgursal45/online-shopping-cart-system">Source&nbsp;code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="25%" align="center">
+      <a href="https://skyline-analytics.netlify.app"><img src="./assets/skyline.svg" width="180" alt="Skyline Analytics demo"></a>
+    </td>
+    <td>
+      <strong>Skyline Analytics</strong><br>
+      A real-time weather analytics app that adapts its interface to live weather conditions.<br>
+      <sub>React.js · OpenWeatherMap API · MUI</sub><br>
+      <a href="https://skyline-analytics.netlify.app">Live&nbsp;demo</a> · <a href="https://github.com/aniketgursal45/skyline-analytics">Source&nbsp;code</a>
+    </td>
+  </tr>
+</table>
 
-## 👨‍💻 About Me
+## <img src="./assets/tools.svg" width="26" alt=""> Tech Stack
 
-Hi, I'm Aniket Gursal, a Full Stack Developer and Java Backend Engineer from Pune, India.
+**Languages** &nbsp; `Java` `JavaScript` `SQL` `C`
 
-I have hands-on experience in Java, Spring Boot, REST APIs, MySQL, React.js, Hibernate, and JPA. During my internship at Nexanova Protech, I worked on backend development, database operations, and web application development.
+**Backend** &nbsp; `Spring Boot` `Spring MVC` `Hibernate` `JPA` `REST APIs` `JSP` `Servlets` `JDBC`
 
-I have built projects such as TastyTrack, an Online Shopping Cart System, and Skyline Analytics, where I applied my knowledge of full-stack development, API design, and database management.
+**Frontend** &nbsp; `React.js` `MUI`
 
-I am passionate about creating scalable applications, solving real-world problems, and continuously improving my software development skills. Currently, I am seeking opportunities to contribute to innovative projects while growing as a software developer.
+**Database & tools** &nbsp; `MySQL` `Git` `GitHub` `Postman` `Maven`
 
-## 🛠️ Tech Stack
+## <img src="./assets/trophy.svg" width="26" alt=""> Certifications & Achievements
 
-<div align="center">
+- **Best Paper Award** — NTAI International Conference 2025, *RTP Voice Predictor*
+- **Data Structures & Algorithms in Java** (Alpha) — Apna College
 
-**Languages**
+## <img src="./assets/stats.svg" width="26" alt=""> GitHub Stats
 
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-%2300758F.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+<p align="center">
+  <img width="390" src="https://github-readme-stats-fast.vercel.app/api?username=aniketgursal45&amp;show_icons=true&amp;hide_border=true&amp;bg_color=191631&amp;title_color=FFC28C&amp;text_color=E4DFF7&amp;icon_color=80E7D5&amp;ring_color=80E7D5&amp;border_radius=10" alt="Aniket Gursal's GitHub stats">
+  <img width="300" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=aniketgursal45&amp;layout=compact&amp;hide_border=true&amp;bg_color=191631&amp;title_color=FFC28C&amp;text_color=E4DFF7&amp;icon_color=80E7D5&amp;ring_color=80E7D5&amp;border_radius=10" alt="Most used languages on GitHub">
+</p>
+<p align="center">
+  <img width="495" src="https://streak-stats.demolab.com/?user=aniketgursal45&amp;hide_border=true&amp;background=191631&amp;ring=80E7D5&amp;fire=FF966D&amp;currStreakNum=FFCA94&amp;currStreakLabel=FFCA94&amp;sideNums=FFCA94&amp;sideLabels=E4DFF7&amp;dates=AEA8CC&amp;stroke=383156&amp;border_radius=10" alt="Aniket Gursal's GitHub contribution streak">
+</p>
 
-**Frameworks & Backend**
+## <img src="./assets/mail.svg" width="26" alt=""> Connect With Me
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-%236DB33F.svg?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Spring MVC](https://img.shields.io/badge/Spring_MVC-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white)
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+<p align="center">
+  <a href="https://www.linkedin.com/in/aniket-gursal-7659b1272"><img src="./assets/linkedin.svg" width="94" alt="LinkedIn"></a>
+  <a href="https://github.com/aniketgursal45"><img src="./assets/github.svg" width="94" alt="GitHub"></a>
+  <a href="mailto:aniketgursal2210@gmail.com"><img src="./assets/gmail.svg" width="94" alt="Gmail"></a>
+</p>
 
-**Database & Tools**
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=aniketgursal45&amp;color=674B9D&amp;style=flat-square&amp;label=Profile+Views" alt="Profile views">
+</p>
 
-![MySQL](https://img.shields.io/badge/MySQL-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apache-maven&logoColor=white)
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-| Project | Description | Tech Stack | Links |
-|---------|-------------|------------|-------|
-| 🍔 **TastyTrack** | Full-stack food ordering platform with JWT auth, cart management, and real-time order tracking | React.js · Spring Boot · MySQL | [![Live](https://img.shields.io/badge/Live-4CAF50?style=flat-square&logo=netlify&logoColor=white)](https://tastytrack-app.netlify.app) [![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/aniketgursal45/tastytrack-frontend) |
-| 🛒 **Online Shopping Cart** | MVC-based e-commerce app with login, cart, checkout and admin CRUD | JSP · Servlets · JDBC · MySQL | [![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/aniketgursal45/online-shopping-cart-system) |
-| 🌤️ **Skyline Analytics** | Real-time weather analytics app with dynamic UI based on live weather data | React.js · OpenWeatherMap API · MUI | [![Live](https://img.shields.io/badge/Live-4CAF50?style=flat-square&logo=netlify&logoColor=white)](https://skyline-analytics.netlify.app) [![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/aniketgursal45/skyline-analytics) |
-
-</div>
-
----
-
-## 🏆 Certifications & Achievements
-
-- 🎖️ **Best Paper Award** — NTAI International Conference 2025 *(RTP Voice Predictor)*
-- 📜 **Data Structures & Algorithms in Java** (Alpha) — Apna College
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.shion.dev/api?username=aniketgursal45&show_icons=true&theme=tokyonight&hide_border=true&v=1" alt="Aniket's GitHub Stats" />
-<img height="180em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=aniketgursal45&layout=compact&theme=tokyonight&hide_border=true&v=1" alt="Aniket's Top Languages" />
-
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=aniketgursal45&theme=tokyonight&hide_border=true&v=1" alt="GitHub Streak" />
-
-</div>
-
----
-
-## 📫 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aniket-gursal-7659b1272)
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aniketgursal45)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aniketgursal2210@gmail.com)
-
-</div>
-
-<div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=aniketgursal45&color=1565C0&style=flat-square&label=Profile+Views)
-
-</div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,100:1565C0&height=100&section=footer" />
-
-</div>
+<img src="./assets/night.svg" width="100%" alt="">

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64" height="64" viewBox="0 0 16 16" role="img" aria-labelledby="title desc">
+<title id="title">coffee</title>
+<desc id="desc">Decorative pixel icon.</desc>
+<defs>
+</defs>
+<style>
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g ><g shape-rendering="crispEdges"><path fill="#251636" d="M2 4h10v1h-10zM1 5h1v1h-1zM12 5h2v1h-2zM1 6h1v1h-1zM11 6h1v1h-1zM14 6h1v1h-1zM1 7h1v1h-1zM11 7h1v1h-1zM14 7h1v1h-1zM1 8h1v1h-1zM11 8h1v1h-1zM14 8h1v1h-1zM1 9h1v1h-1zM12 9h2v1h-2zM2 10h1v1h-1zM10 10h1v1h-1zM3 11h7v1h-7zM1 12h13v1h-13zM2 13h1v1h-1zM12 13h1v1h-1zM3 14h9v1h-9z"/><path fill="#414367" d="M11 9h1v1h-1z"/><path fill="#ff8a54" d="M4 1h1v1h-1zM7 1h1v1h-1zM10 1h1v1h-1zM3 2h1v1h-1zM6 2h1v1h-1zM9 2h1v1h-1zM4 3h1v1h-1zM7 3h1v1h-1zM10 3h1v1h-1zM3 13h7v1h-7z"/><path fill="#ffeece" d="M2 5h10v1h-10zM2 6h1v1h-1zM12 6h2v1h-2zM2 7h1v1h-1zM2 8h1v1h-1zM3 9h7v1h-7z"/><path fill="#fff4ee" d="M3 6h7v1h-7zM3 7h7v1h-7zM3 8h7v1h-7z"/><path fill="#efae62" d="M10 6h1v1h-1zM10 7h1v1h-1zM10 8h1v1h-1zM2 9h1v1h-1zM10 9h1v1h-1zM3 10h7v1h-7z"/><path fill="#d9554f" d="M10 13h2v1h-2z"/></g>
+</g>
+</svg>
