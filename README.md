@@ -1,8 +1,16 @@
-<!-- Keep assets/ beside this file. Both banners contain their own CSS animation. -->
-<picture>
-  <source media="(max-width: 680px)" srcset="./assets/pune-mobile.svg">
-  <img src="./assets/pune.svg" width="100%" alt="Aniket Gursal · Full-Stack Developer and Java Backend Engineer · Pune, India">
-</picture>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1565C0,100:0D47A1&height=200&section=header&text=Aniket%20Gursal&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Java%20Backend%20Engineer&descAlignY=55&descAlign=50" />
+
+</div>
+
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=1565C0&center=true&vCenter=true&width=600&lines=Java+%2B+Spring+Boot+Developer;Full+Stack+Web+Developer;React.js+%2B+REST+API+Builder;Building+Scalable+Backend+Systems)](https://git.io/typing-svg)
+
+</div>
+
+---
 
 ## <img src="./assets/coffee.svg" width="26" alt=""> About Me
 
